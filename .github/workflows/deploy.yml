@@ -1,4 +1,4 @@
-name: Deploy blog to GitHub Pages
+name: Redirect old site to new address
 
 on:
   push:
@@ -21,23 +21,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup PHP
-        uses: shivammathur/setup-php@v2
-        with:
-          php-version: '8.4'
-          extensions: pdo_sqlite, sqlite3, mbstring, gd, curl, openssl, zip, fileinfo
-          coverage: none
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-
-      - name: Import content from content/
-        run: php tools/import-content.php --site=site --content=content
-
-      - name: Export static site (Typecho + Cuckoo theme)
-        run: node tools/export-static.mjs --php=php --out=dist --public-url=https://8sdghg4nzm-rgb.github.io/shiguang
+      - name: Prepare redirect artifact
+        run: |
+          mkdir -p dist
+          cp redirect/index.html dist/index.html
+          cp redirect/index.html dist/404.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
