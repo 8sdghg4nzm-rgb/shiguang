@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e08a5f"/>
+      <stop offset="1" stop-color="#b84a2a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="url(#g)"/>
+  <circle cx="120" cy="120" r="104" fill="none" stroke="#fbf1e2" stroke-opacity="0.55" stroke-width="2.5"/>
+  <text x="120" y="160" text-anchor="middle" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="116" fill="#fbf1e2">林</text>
+</svg>

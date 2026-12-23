@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6f2a21"/>
+      <stop offset="1" stop-color="#a94a3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#f0b25a" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f0b25a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect width="1200" height="750" filter="url(#grain)" opacity="0.8"/>
+  <rect x="36" y="36" width="1128" height="678" rx="30" fill="none" stroke="#f6ead8" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <text x="84" y="104" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="6" fill="#f6ead8" fill-opacity="0.75">SHIGUANG NOTES · NO.07</text>
+
+  <!-- 深蓝圆 -->
+  <circle cx="352" cy="404" r="238" fill="#15203a"/>
+  <circle cx="352" cy="404" r="238" fill="none" stroke="#f0b25a" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 10"/>
+
+  <!-- 柱状图 -->
+  <g>
+    <rect x="146" y="512" width="58" height="98" rx="8" fill="#f6ead8" fill-opacity="0.55"/>
+    <rect x="228" y="462" width="58" height="148" rx="8" fill="#f6ead8" fill-opacity="0.72"/>
+    <rect x="310" y="408" width="58" height="202" rx="8" fill="#f0b25a"/>
+    <rect x="392" y="346" width="58" height="264" rx="8" fill="#f6ead8" fill-opacity="0.88"/>
+    <rect x="474" y="274" width="58" height="336" rx="8" fill="#f0b25a"/>
+  </g>
+  <!-- 基线与趋势 -->
+  <line x1="120" y1="612" x2="560" y2="612" stroke="#f6ead8" stroke-opacity="0.4" stroke-width="2.5"/>
+  <path d="M150 470 L240 420 L330 356 L420 282 L512 196" fill="none" stroke="#fbe3b4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#fbe3b4">
+    <circle cx="150" cy="470" r="9"/><circle cx="240" cy="420" r="9"/><circle cx="330" cy="356" r="9"/><circle cx="420" cy="282" r="9"/><circle cx="512" cy="196" r="11"/>
+  </g>
+  <path d="M498 184 L536 180 L530 218 Z" fill="#fbe3b4"/>
+
+  <!-- 大字 -->
+  <text x="676" y="668" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="392" fill="#f6ead8">经</text>
+
+  <text x="712" y="126" font-family="'Noto Serif SC','STZHONGS','SimSun',serif" font-size="34" fill="#f6ead8">置身事内</text>
+  <text x="714" y="160" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" letter-spacing="4" fill="#f0b25a">UNDERSTANDING THE ECONOMY</text>
+
+  <text x="84" y="668" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" letter-spacing="3" fill="#f6ead8" fill-opacity="0.65">GOVERNMENT · MARKET · EVERYDAY LIFE</text>
+</svg>

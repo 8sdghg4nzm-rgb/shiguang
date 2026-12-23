@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d86a44"/>
+      <stop offset="0.55" stop-color="#c1502e"/>
+      <stop offset="1" stop-color="#a63d1f"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#g)"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+  <text x="32" y="45" text-anchor="middle" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="34" fill="#fff8f1">拾</text>
+</svg>

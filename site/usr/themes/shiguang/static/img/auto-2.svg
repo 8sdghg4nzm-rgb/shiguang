@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5e7d0"/>
+      <stop offset="1" stop-color="#e6c79c"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" filter="url(#grain)" opacity="0.8"/>
+  <g fill="none" stroke="#c1502e" stroke-width="3">
+    <path d="M120 560 A 360 360 0 0 1 480 200"/>
+    <path d="M200 560 A 280 280 0 0 1 480 280" stroke="#2a2118" stroke-opacity="0.35"/>
+    <path d="M280 560 A 200 200 0 0 1 480 360" stroke="#2a2118" stroke-opacity="0.35"/>
+  </g>
+  <circle cx="120" cy="560" r="14" fill="#2a2118"/>
+  <circle cx="480" cy="200" r="14" fill="#c1502e"/>
+  <text x="560" y="470" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="220" fill="#2a2118">拾光</text>
+  <text x="564" y="536" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" letter-spacing="8" fill="#2a2118" fill-opacity="0.7">SHIGUANG NOTES</text>
+  <text x="96" y="110" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="6" fill="#2a2118" fill-opacity="0.75">记录思考 · 生活 · 代码</text>
+</svg>

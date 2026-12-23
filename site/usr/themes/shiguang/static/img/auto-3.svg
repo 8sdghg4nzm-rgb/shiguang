@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b2f52"/>
+      <stop offset="1" stop-color="#6b4a6e"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" filter="url(#grain)" opacity="0.8"/>
+  <g fill="#f4e6d4" fill-opacity="0.5">
+    <circle cx="140" cy="160" r="5"/><circle cx="230" cy="160" r="5"/><circle cx="320" cy="160" r="5"/><circle cx="410" cy="160" r="5"/>
+    <circle cx="140" cy="250" r="5"/><circle cx="230" cy="250" r="5"/><circle cx="320" cy="250" r="5"/><circle cx="410" cy="250" r="5"/>
+    <circle cx="140" cy="340" r="5"/><circle cx="230" cy="340" r="5"/><circle cx="320" cy="340" r="5"/><circle cx="410" cy="340" r="5"/>
+  </g>
+  <circle cx="900" cy="430" r="230" fill="#e9a13b" fill-opacity="0.9"/>
+  <circle cx="900" cy="430" r="300" fill="none" stroke="#f4e6d4" stroke-opacity="0.35" stroke-width="2.5" stroke-dasharray="3 12"/>
+  <text x="96" y="520" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="230" fill="#f4e6d4">拾光</text>
+  <text x="100" y="590" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" letter-spacing="8" fill="#f4e6d4" fill-opacity="0.75">SHIGUANG NOTES</text>
+  <text x="96" y="110" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="6" fill="#f4e6d4" fill-opacity="0.8">记录思考 · 生活 · 代码</text>
+</svg>

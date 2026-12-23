@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18213f"/>
+      <stop offset="0.42" stop-color="#4c4177"/>
+      <stop offset="0.68" stop-color="#c4746c"/>
+      <stop offset="0.86" stop-color="#f0ad78"/>
+      <stop offset="1" stop-color="#f6c98f"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fde3ad" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#f7c98a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f7c98a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky)"/>
+  <g fill="#fdf3da">
+    <circle cx="120" cy="96" r="2.6" opacity="0.8"/><circle cx="236" cy="152" r="2" opacity="0.55"/><circle cx="332" cy="82" r="2.4" opacity="0.7"/>
+    <circle cx="470" cy="128" r="1.8" opacity="0.5"/><circle cx="640" cy="70" r="2.2" opacity="0.6"/><circle cx="760" cy="132" r="2.6" opacity="0.75"/>
+    <circle cx="884" cy="86" r="2" opacity="0.5"/><circle cx="1010" cy="140" r="2.4" opacity="0.7"/><circle cx="1104" cy="78" r="2" opacity="0.55"/>
+    <circle cx="176" cy="224" r="1.8" opacity="0.45"/><circle cx="560" cy="212" r="1.6" opacity="0.4"/><circle cx="948" cy="216" r="1.8" opacity="0.45"/>
+  </g>
+
+  <!-- 太阳 -->
+  <circle cx="420" cy="470" r="260" fill="url(#sunGlow)"/>
+  <circle cx="420" cy="470" r="112" fill="#fbe0a6"/>
+
+  <!-- 飞鸟 -->
+  <g fill="none" stroke="#2c2549" stroke-width="4.5" stroke-linecap="round" opacity="0.8">
+    <path d="M596 262 Q 610 248 624 262 Q 638 248 652 262"/>
+    <path d="M676 226 Q 686 216 696 226 Q 706 216 716 226"/>
+    <path d="M548 310 Q 556 302 564 310 Q 572 302 580 310"/>
+  </g>
+
+  <!-- 远山 -->
+  <path d="M0 540 C 120 492, 210 520, 320 500 C 440 478, 520 506, 640 486 C 760 466, 860 506, 980 488 C 1070 474, 1140 494, 1200 486 L1200 750 L0 750 Z" fill="#3b3163" fill-opacity="0.86"/>
+  <!-- 近山 -->
+  <path d="M0 612 C 150 556, 280 596, 420 574 C 560 552, 690 606, 840 580 C 980 556, 1090 600, 1200 574 L1200 750 L0 750 Z" fill="#231f43"/>
+  <!-- 前景 -->
+  <path d="M0 690 C 180 650, 330 690, 520 668 C 720 644, 900 694, 1200 660 L1200 750 L0 750 Z" fill="#16142e"/>
+
+  <!-- 大字 -->
+  <text x="716" y="676" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="392" fill="#f8ecd4">慢</text>
+
+  <rect x="36" y="36" width="1128" height="678" rx="30" fill="none" stroke="#f8ecd4" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <text x="84" y="104" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="6" fill="#f8ecd4" fill-opacity="0.8">SHIGUANG NOTES · NO.05</text>
+
+  <text x="756" y="130" font-family="'Noto Serif SC','STZHONGS','SimSun',serif" font-size="34" fill="#f8ecd4">年度复盘</text>
+  <text x="758" y="164" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" letter-spacing="4" fill="#fbe0a6">RHYTHM &amp; FOCUS</text>
+</svg>

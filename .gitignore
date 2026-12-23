@@ -1,0 +1,10 @@
+# 构建产物与本地预览
+dist/
+.preview/
+*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

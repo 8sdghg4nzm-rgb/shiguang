@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f3e4"/>
+      <stop offset="1" stop-color="#cfe0c0"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" filter="url(#grain)" opacity="0.8"/>
+  <rect x="36" y="36" width="1128" height="678" rx="30" fill="none" stroke="#1f3d2b" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <text x="84" y="104" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="6" fill="#1f3d2b" fill-opacity="0.7">SHIGUANG NOTES · NO.06</text>
+
+  <!-- 植物枝叶 -->
+  <g>
+    <path d="M120 700 C 200 560, 250 430, 330 330 C 390 256, 450 200, 540 150" fill="none" stroke="#1f3d2b" stroke-width="9" stroke-linecap="round"/>
+    <path d="M330 330 C 360 380, 400 410, 456 420" fill="none" stroke="#1f3d2b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M250 470 C 200 450, 160 450, 120 470" fill="none" stroke="#1f3d2b" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- 叶子 -->
+    <g fill="#2f5d43">
+      <path d="M236 486 C 170 470, 132 410, 142 340 C 210 366, 250 420, 236 486 Z"/>
+      <path d="M292 380 C 300 310, 352 258, 420 246 C 410 318, 360 368, 292 380 Z" fill="#4c8060"/>
+      <path d="M376 282 C 384 216, 440 168, 508 158 C 498 226, 448 272, 376 282 Z" fill="#2f5d43"/>
+      <path d="M462 196 C 484 150, 530 122, 584 118 C 566 166, 520 194, 462 196 Z" fill="#6b9a78"/>
+      <path d="M330 336 C 270 356, 220 404, 206 470 C 274 456, 320 408, 330 336 Z" fill="#6b9a78"/>
+      <path d="M400 420 C 436 380, 486 366, 540 376 C 512 424, 456 440, 400 420 Z" fill="#3d6d52"/>
+      <path d="M126 472 C 88 452, 62 420, 56 380 C 100 392, 128 426, 126 472 Z" fill="#4c8060"/>
+    </g>
+    <!-- 叶脉 -->
+    <g fill="none" stroke="#f1f3e4" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round">
+      <path d="M232 480 C 200 428, 168 384, 150 352"/>
+      <path d="M302 372 C 338 330, 374 290, 408 256"/>
+      <path d="M386 276 C 424 234, 462 198, 498 168"/>
+      <path d="M322 344 C 286 380, 242 424, 214 462"/>
+    </g>
+  </g>
+
+  <!-- 印章 -->
+  <g transform="rotate(6 930 250)">
+    <rect x="836" y="160" width="196" height="196" rx="26" fill="#d9583a"/>
+    <rect x="850" y="174" width="168" height="168" rx="18" fill="none" stroke="#f7efdf" stroke-opacity="0.55" stroke-width="3"/>
+    <text x="934" y="318" text-anchor="middle" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="132" fill="#f7efdf">草</text>
+  </g>
+
+  <!-- 小印章 -->
+  <g transform="rotate(-5 1050 470)">
+    <rect x="988" y="408" width="124" height="124" rx="18" fill="none" stroke="#1f3d2b" stroke-width="3"/>
+    <text x="1050" y="462" text-anchor="middle" font-family="'Noto Serif SC','STZHONGS','SimSun',serif" font-size="34" fill="#1f3d2b">人间</text>
+    <text x="1050" y="506" text-anchor="middle" font-family="'Noto Serif SC','STZHONGS','SimSun',serif" font-size="34" fill="#1f3d2b">草木</text>
+  </g>
+
+  <text x="760" y="646" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-size="44" fill="#1f3d2b">把日子过出滋味</text>
+  <text x="762" y="684" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" letter-spacing="4" fill="#1f3d2b" fill-opacity="0.65">READING NOTES · WANG ZENGQI</text>
+</svg>

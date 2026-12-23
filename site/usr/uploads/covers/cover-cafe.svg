@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33201a"/>
+      <stop offset="1" stop-color="#5d3a2b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.24" cy="0.36" r="0.55">
+      <stop offset="0" stop-color="#f2c078" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#f2c078" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.08"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <rect width="1200" height="750" filter="url(#grain)" opacity="0.8"/>
+  <rect x="36" y="36" width="1128" height="678" rx="30" fill="none" stroke="#f6ead6" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <text x="84" y="104" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="6" fill="#f6ead6" fill-opacity="0.72">SHIGUANG NOTES · NO.04</text>
+
+  <!-- 窗光 -->
+  <rect x="110" y="150" width="470" height="470" rx="235" fill="#f6ead6" fill-opacity="0.05" stroke="#f6ead6" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- 咖啡杯（俯视） -->
+  <g transform="translate(345 392)">
+    <circle r="186" fill="#22130f" fill-opacity="0.55"/>
+    <circle r="186" fill="none" stroke="#f6ead6" stroke-opacity="0.3" stroke-width="3"/>
+    <!-- 杯把 -->
+    <path d="M150 -34 A 64 64 0 0 1 150 46" fill="none" stroke="#f2e2c9" stroke-width="26" stroke-linecap="round"/>
+    <!-- 杯身 -->
+    <circle r="124" fill="#f2e2c9"/>
+    <circle r="108" fill="#fbf3e4"/>
+    <circle r="92" fill="#6b3f28"/>
+    <circle r="92" fill="none" stroke="#3a1f15" stroke-opacity="0.5" stroke-width="5"/>
+    <!-- 拉花：叶形 -->
+    <path d="M0 58 C -44 22, -46 -28, 0 -64 C 46 -28, 44 22, 0 58 Z" fill="#f6e7cf"/>
+    <path d="M0 66 L0 -76" stroke="#6b3f28" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 36 C 16 22, 30 18, 38 16 M0 12 C 20 -2, 34 -8, 44 -10 M0 -12 C 16 -26, 28 -32, 36 -36 M0 36 C -16 22, -30 18, -38 16 M0 12 C -20 -2, -34 -8, -44 -10 M0 -12 C -16 -26, -28 -32, -36 -36" stroke="#6b3f28" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <!-- 勺 -->
+    <g transform="rotate(28 150 130)">
+      <rect x="140" y="118" width="170" height="14" rx="7" fill="#f2e2c9"/>
+      <ellipse cx="322" cy="125" rx="26" ry="16" fill="#f2e2c9"/>
+    </g>
+  </g>
+
+  <!-- 热气 -->
+  <g fill="none" stroke="#f6ead6" stroke-opacity="0.5" stroke-width="5" stroke-linecap="round">
+    <path d="M292 214 C 276 184, 306 168, 290 138 C 282 122, 292 108, 298 98"/>
+    <path d="M344 190 C 328 158, 360 142, 344 110 C 336 94, 346 80, 352 70"/>
+    <path d="M396 214 C 380 184, 410 168, 394 138 C 386 122, 396 108, 402 98"/>
+  </g>
+
+  <!-- 大字 -->
+  <text x="680" y="668" font-family="'Noto Serif SC','Source Han Serif SC','STZHONGS','SimSun',serif" font-weight="900" font-size="392" fill="#f6ead6">啡</text>
+
+  <text x="780" y="132" font-family="'Noto Serif SC','STZHONGS','SimSun',serif" font-size="34" fill="#f6ead6">城市漫步</text>
+  <text x="782" y="166" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" letter-spacing="4" fill="#f2c078">A CUP OF QUIET</text>
+
+  <text x="84" y="668" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" letter-spacing="3" fill="#f6ead6" fill-opacity="0.6">SLOW MORNING · WARM CUP · SOFT LIGHT</text>
+</svg>
