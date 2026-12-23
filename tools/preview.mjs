@@ -23,6 +23,7 @@ const MIME = {
   '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf',
   '.eot': 'application/vnd.ms-fontobject', '.otf': 'font/otf', '.txt': 'text/plain; charset=utf-8', '.map': 'application/json',
   '.mp4': 'video/mp4', '.webm': 'video/webm', '.mp3': 'audio/mpeg',
+  '.m4a': 'audio/mp4', '.aac': 'audio/aac', '.ogg': 'audio/ogg', '.wav': 'audio/wav', '.flac': 'audio/flac',
 };
 
 http.createServer((req, res) => {
@@ -37,6 +38,25 @@ http.createServer((req, res) => {
     res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
     return res.end(fs.existsSync(nf) ? fs.readFileSync(nf) : '404');
   }
-  res.writeHead(200, { 'Content-Type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream' });
-  fs.createReadStream(file).pipe(res);
+  const stat = fs.statSync(file);
+  const type = MIME[path.extname(file).toLowerCase()] || 'application/octet-stream';
+  const size = stat.size;
+  const baseHead = { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Cache-Control': 'no-cache' };
+  // 支持 Range（音频/视频拖动与时长探测需要 206 + Content-Length）
+  let start = 0, end = size - 1, status = 200;
+  const range = /^bytes=(\d*)-(\d*)$/.exec(String(req.headers.range || '').trim());
+  if (range && (range[1] !== '' || range[2] !== '')) {
+    if (range[1] === '') { start = Math.max(0, size - Number(range[2])); }
+    else { start = Number(range[1]); if (range[2] !== '') end = Math.min(size - 1, Number(range[2])); }
+    if (start > end || start >= size) {
+      res.writeHead(416, { ...baseHead, 'Content-Range': `bytes */${size}` });
+      return res.end();
+    }
+    status = 206;
+    baseHead['Content-Range'] = `bytes ${start}-${end}/${size}`;
+  }
+  if (status === 200 && size === 0) { res.writeHead(200, { ...baseHead, 'Content-Length': '0' }); return res.end(); }
+  res.writeHead(status, { ...baseHead, 'Content-Length': String(end - start + 1) });
+  if (req.method === 'HEAD') return res.end();
+  fs.createReadStream(file, { start, end }).pipe(res);
 }).listen(PORT, '127.0.0.1', () => console.log(`[preview] http://127.0.0.1:${PORT}${PREFIX}/ -> ${DIR}`));

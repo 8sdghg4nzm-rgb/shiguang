@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>拾光笔记 · 内容后台</title>
+<link rel="icon" href="../usr/themes/Cuckoo/assets/images/favicon.ico">
+<link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+
+<!-- 登录 / 令牌 -->
+<div id="loginView" class="login-wrap" hidden>
+  <div class="login-card">
+    <div class="login-badge">拾</div>
+    <h1>拾光笔记 · 内容后台</h1>
+    <p class="login-sub">在线管理文章、页面、分类标签、站点设置与背景音乐。保存后自动提交到 GitHub，由 Actions 重新部署上线。</p>
+    <div id="loginError" class="alert error" hidden></div>
+    <label class="field">
+      <span>GitHub 细粒度令牌（Fine-grained token）</span>
+      <input id="tokenInput" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="login-actions">
+      <button id="loginBtn" type="button" class="btn primary block">进入后台</button>
+      <button id="readonlyBtn" type="button" class="btn ghost block">只读浏览（暂不填令牌）</button>
+    </div>
+    <details class="guide">
+      <summary>如何获取令牌？</summary>
+      <ol>
+        <li>打开 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 新建 Fine-grained token</a></li>
+        <li>Token name 随意（如 <code>shiguang-admin</code>），Expiration 建议 90 天或更久</li>
+        <li>Repository access 选 <b>Only select repositories</b>，只勾选 <code>shiguang</code></li>
+        <li>Permissions → Repository permissions → <b>Contents</b> 设为 <b>Read and write</b>（Metadata 会自动显示为 Read-only）</li>
+        <li>点击 Generate token，复制 <code>github_pat_…</code> 粘贴到上方输入框</li>
+      </ol>
+      <p class="hint">令牌只保存在本机浏览器（localStorage），只会发送给 api.github.com；换设备或清除浏览器数据后需要重新填写。</p>
+    </details>
+  </div>
+</div>
+
+<!-- 主界面 -->
+<div id="mainView" class="app" hidden>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">拾</span>
+      <div class="brand-text">
+        <strong>拾光笔记</strong>
+        <span>内容后台</span>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="refreshBtn" type="button" class="btn ghost sm">刷新</button>
+      <a class="btn ghost sm" href="../" target="_blank" rel="noopener">查看博客 ↗</a>
+      <button id="logoutBtn" type="button" class="btn ghost sm">退出</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="side">
+      <nav id="nav" class="nav">
+        <button type="button" class="nav-btn" data-view="posts">文章</button>
+        <button type="button" class="nav-btn" data-view="pages">独立页面</button>
+        <button type="button" class="nav-btn" data-view="taxonomies">分类与标签</button>
+        <button type="button" class="nav-btn" data-view="settings">站点设置</button>
+        <button type="button" class="nav-btn" data-view="music">背景音乐</button>
+      </nav>
+      <div class="side-foot">
+        <a id="repoLink" href="https://github.com/8sdghg4nzm-rgb/shiguang" target="_blank" rel="noopener">GitHub 仓库</a>
+        <a id="actionsLink" href="https://github.com/8sdghg4nzm-rgb/shiguang/actions" target="_blank" rel="noopener">部署记录</a>
+      </div>
+    </aside>
+    <main id="content" class="content"></main>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <h3 id="modalTitle"></h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button id="modalCancel" type="button" class="btn ghost">取消</button>
+      <button id="modalOk" type="button" class="btn primary">确定</button>
+    </div>
+  </div>
+</div>
+
+<div id="tokenModal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <h3>填写 GitHub 令牌</h3>
+    <p style="margin-bottom:12px">保存修改需要一个对仓库 <code>shiguang</code> 有 <b>Contents 读写权限</b>的细粒度令牌。令牌只保存在本机浏览器，只发送给 api.github.com。</p>
+    <input id="tokenModalInput" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+    <div id="tokenModalError" class="alert error" hidden style="margin:12px 0 0"></div>
+    <div class="modal-actions" style="margin-top:16px">
+      <button id="tokenModalCancel" type="button" class="btn ghost">取消</button>
+      <button id="tokenModalOk" type="button" class="btn primary">验证并登录</button>
+    </div>
+  </div>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>

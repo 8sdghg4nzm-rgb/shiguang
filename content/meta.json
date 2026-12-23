@@ -1,0 +1,86 @@
+{
+  "site": {
+    "title": "拾光笔记",
+    "describe": "记录关于技术、阅读与生活的思考。不追热点，只写值得反复读的东西。",
+    "seoDescription": "记录思考、生活与代码的个人角落。",
+    "keywords": "个人博客,拾光笔记,技术手记,生活随笔,读书笔记,Typecho",
+    "copy": "&copy; {year} <a href=\"{site}\">{name}</a>",
+    "primaryColor": "pink",
+    "accentColor": "pink"
+  },
+  "categories": [
+    {
+      "name": "技术手记",
+      "slug": "tech",
+      "description": "建站、工具与效率的实践笔记",
+      "order": 1
+    },
+    {
+      "name": "生活随笔",
+      "slug": "life",
+      "description": "城市、咖啡与慢下来的日常",
+      "order": 2
+    },
+    {
+      "name": "读书笔记",
+      "slug": "reading",
+      "description": "读过的书，和它们留下的东西",
+      "order": 3
+    }
+  ],
+  "tags": [
+    {
+      "name": "Typecho",
+      "slug": "typecho"
+    },
+    {
+      "name": "建站",
+      "slug": "site-building"
+    },
+    {
+      "name": "写作",
+      "slug": "writing"
+    },
+    {
+      "name": "效率",
+      "slug": "productivity"
+    },
+    {
+      "name": "工具",
+      "slug": "tools"
+    },
+    {
+      "name": "笔记法",
+      "slug": "note-taking"
+    },
+    {
+      "name": "咖啡",
+      "slug": "coffee"
+    },
+    {
+      "name": "城市漫步",
+      "slug": "city-walk"
+    },
+    {
+      "name": "年度复盘",
+      "slug": "annual-review"
+    },
+    {
+      "name": "慢生活",
+      "slug": "slow-living"
+    },
+    {
+      "name": "阅读",
+      "slug": "reading"
+    },
+    {
+      "name": "散文",
+      "slug": "prose"
+    },
+    {
+      "name": "经济",
+      "slug": "economics"
+    }
+  ],
+  "music": []
+}
