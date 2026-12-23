@@ -1,9 +1,10 @@
 {
   "site": {
-    "title": "拾光笔记",
-    "describe": "记录关于技术、阅读与生活的思考。不追热点，只写值得反复读的东西。",
-    "seoDescription": "记录思考、生活与代码的个人角落。",
-    "keywords": "个人博客,拾光笔记,技术手记,生活随笔,读书笔记,Typecho",
+    "title": "拾光",
+    "nickname": "汤圆",
+    "describe": "把零碎的日子揉成汤圆，慢慢煮，慢慢甜。",
+    "seoDescription": "拾光的小站：把零碎的日子揉成汤圆，慢慢煮，慢慢甜。",
+    "keywords": "个人博客,拾光,汤圆,技术手记,生活随笔,读书笔记,Typecho",
     "copy": "&copy; {year} <a href=\"{site}\">{name}</a>",
     "primaryColor": "pink",
     "accentColor": "pink"

@@ -206,6 +206,19 @@ function loadMusicTracks() {
   }
 }
 
+function loadSiteTitle() {
+  try {
+    const meta = JSON.parse(fs.readFileSync(path.join(CONTENT, 'meta.json'), 'utf8'));
+    const t = meta && meta.site && String(meta.site.title || '').trim();
+    return t || '拾光';
+  } catch (e) {
+    return '拾光';
+  }
+}
+function escapeHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
 /* ---------------- 背景音乐播放器（注入到 static-enhance.js） ---------------- */
 
 function musicPlayerJs() {
@@ -490,17 +503,18 @@ a{color:inherit;text-decoration:none}
 .back:hover{text-decoration:underline}`;
 
 function searchHtml() {
+  const SITE_TITLE = escapeHtml(loadSiteTitle());
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>搜索 - 拾光笔记</title>
+<title>搜索 - ${SITE_TITLE}</title>
 <link rel="shortcut icon" href="${PUBLIC_URL}/usr/themes/Cuckoo/assets/images/favicon.ico">
 <style>${SHELL_CSS}</style>
 </head>
 <body>
-<div class="topbar"><a class="brand" href="${PUBLIC_URL}/">拾光笔记</a><span class="sub">搜索</span></div>
+<div class="topbar"><a class="brand" href="${PUBLIC_URL}/">${SITE_TITLE}</a><span class="sub">搜索</span></div>
 <div class="wrap">
   <div class="searchbar">
     <input id="q" type="search" placeholder="输入关键词搜索文章…" autocomplete="off">
@@ -564,17 +578,18 @@ function searchHtml() {
 }
 
 function notFoundHtml() {
+  const SITE_TITLE = escapeHtml(loadSiteTitle());
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>页面走丢了 - 拾光笔记</title>
+<title>页面走丢了 - ${SITE_TITLE}</title>
 <link rel="shortcut icon" href="${PUBLIC_URL}/usr/themes/Cuckoo/assets/images/favicon.ico">
 <style>${SHELL_CSS}</style>
 </head>
 <body>
-<div class="topbar"><a class="brand" href="${PUBLIC_URL}/">拾光笔记</a><span class="sub">404</span></div>
+<div class="topbar"><a class="brand" href="${PUBLIC_URL}/">${SITE_TITLE}</a><span class="sub">404</span></div>
 <div class="wrap"><div class="empty">这个页面走丢了，就像散落在时光里的句子。<div><a class="back" href="${PUBLIC_URL}/">← 回到首页</a></div></div></div>
 </body>
 </html>

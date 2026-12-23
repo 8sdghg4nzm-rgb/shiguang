@@ -364,6 +364,8 @@ try {
     $themeConf = $themeRow ? json_decode($themeRow, true) : [];
     if (!is_array($themeConf)) $themeConf = [];
     if ($siteTitle !== '') $themeConf['webTitle'] = $siteTitle;
+    // 主题「昵称」（侧边栏/页脚显示的名字），主题配置里的 title 会覆盖全局 title 选项
+    if (isset($siteMeta['nickname']) && trim((string)$siteMeta['nickname']) !== '') $themeConf['title'] = trim((string)$siteMeta['nickname']);
     if (isset($siteMeta['describe'])) $themeConf['describe'] = (string)$siteMeta['describe'];
     if (isset($siteMeta['copy'])) $themeConf['copy'] = (string)$siteMeta['copy'];
     if (!empty($siteMeta['primaryColor'])) $themeConf['primaryColor'] = (string)$siteMeta['primaryColor'];

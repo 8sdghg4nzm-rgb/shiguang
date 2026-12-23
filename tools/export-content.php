@@ -94,6 +94,7 @@ if (is_file($metaPath)) {
 
 $site = [
     'title' => (string)($theme['webTitle'] ?? '') !== '' ? (string)$theme['webTitle'] : ($options['title'] ?? ''),
+    'nickname' => (string)($theme['title'] ?? ''),
     'describe' => (string)($theme['describe'] ?? ''),
     'seoDescription' => $options['description'] ?? '',
     'keywords' => $options['keywords'] ?? '',

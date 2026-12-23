@@ -1109,11 +1109,12 @@
     contentEl.innerHTML = bannerHtml() +
       '<div class="page-head"><div><h2>站点设置</h2><div class="sub">博客名称、描述、页脚与主题配色，保存后自动部署</div></div></div>' +
       '<div class="card settings-grid">' +
-      '<label class="field"><span>站点标题</span><input id="sTitle" type="text" value="' + esc(s.title || '') + '"><p class="hint">显示在顶部导航、浏览器标题与侧边栏作者卡片。</p></label>' +
+      '<label class="field"><span>站点标题</span><input id="sTitle" type="text" value="' + esc(s.title || '') + '"><p class="hint">显示在顶部导航、浏览器标题与搜索引擎结果。</p></label>' +
+      '<label class="field"><span>站点昵称</span><input id="sNickname" type="text" value="' + esc(s.nickname || '') + '"><p class="hint">显示在侧边栏头像旁的昵称、页脚 <code>{name}</code> 以及 RSS 标题。</p></label>' +
       '<label class="field"><span>个人描述（侧边栏）</span><textarea id="sDescribe" rows="2">' + esc(s.describe || '') + '</textarea><p class="hint">显示在侧边栏头像下方；留空时主题会尝试显示随机一言。</p></label>' +
       '<label class="field"><span>SEO 描述</span><textarea id="sSeoDesc" rows="2">' + esc(s.seoDescription || '') + '</textarea><p class="hint">用于搜索引擎与分享卡片的站点描述。</p></label>' +
-      '<label class="field"><span>SEO 关键词</span><input id="sKeywords" type="text" value="' + esc(s.keywords || '') + '"><p class="hint">用英文逗号分隔，例如：个人博客,拾光笔记,读书笔记</p></label>' +
-      '<label class="field"><span>页脚版权文案</span><input id="sCopy" type="text" value="' + esc(s.copy || '') + '"><p class="hint">支持占位符 <code>{year}</code> 当前年份、<code>{name}</code> 站点标题、<code>{site}</code> 站点地址，可写 HTML 链接。</p></label>' +
+      '<label class="field"><span>SEO 关键词</span><input id="sKeywords" type="text" value="' + esc(s.keywords || '') + '"><p class="hint">用英文逗号分隔，例如：个人博客,拾光,读书笔记</p></label>' +
+      '<label class="field"><span>页脚版权文案</span><input id="sCopy" type="text" value="' + esc(s.copy || '') + '"><p class="hint">支持占位符 <code>{year}</code> 当前年份、<code>{name}</code> 站点昵称、<code>{site}</code> 站点地址，可写 HTML 链接。</p></label>' +
       '<div class="row2">' +
       '<label class="field"><span>主题主色</span><select id="sPrimary">' + colorOptionsHtml(s.primaryColor || 'pink') + '</select></label>' +
       '<label class="field"><span>主题强调色</span><select id="sAccent">' + colorOptionsHtml(s.accentColor || 'pink') + '</select></label>' +
@@ -1128,6 +1129,7 @@
     var meta = deepClone(state.meta);
     meta.site = meta.site || {};
     meta.site.title = $('#sTitle').value.trim();
+    meta.site.nickname = $('#sNickname').value.trim();
     meta.site.describe = $('#sDescribe').value.trim();
     meta.site.seoDescription = $('#sSeoDesc').value.trim();
     meta.site.keywords = $('#sKeywords').value.trim();

@@ -1,11 +1,11 @@
-# 拾光笔记 · GitHub Pages 静态站（含在线后台）
+# 拾光 · GitHub Pages 静态站（含在线后台）
 
 线上地址：<https://8sdghg4nzm-rgb.github.io/shiguang/>  
 在线后台：<https://8sdghg4nzm-rgb.github.io/shiguang/admin/>
 
 ## 这个仓库是什么
 
-本仓库保存「拾光笔记」博客，并通过 **GitHub Actions** 自动导出为纯静态页面，发布到 **GitHub Pages**。
+本仓库保存「拾光」博客，并通过 **GitHub Actions** 自动导出为纯静态页面，发布到 **GitHub Pages**。
 
 博客模板仍是 [Typecho](https://typecho.org/) + [Cuckoo（MIKU-Cuckoo）主题](https://github.com/bhaoo/cuckoo)，外观、背景、随机封面与本地 `http://127.0.0.1:8080` 完全一致。因为 GitHub Pages 只能托管静态文件，仓库把「内容」和「模板」分开：
 
@@ -50,7 +50,7 @@ tools/preview.mjs            本地预览 dist/（模拟 Pages 子路径）
 - **文章**：新建、编辑、删除；草稿/发布切换；分类、标签、封面、摘要分隔 `<!--more-->`；Markdown 预览；保存后自动分配 `cid` 与链接
 - **独立页面**：新建、编辑、删除，可选模板（默认页面 / 友链页 / 番剧页）
 - **分类与标签**：改名、改 slug、排序、删除（同步更新所有文章；仍有文章的分类不可删）
-- **站点设置**：站点标题、描述、SEO 描述/关键词、页脚版权、主题主色
+- **站点设置**：站点标题、站点昵称（侧边栏/页脚显示的名字）、个人描述、SEO 描述/关键词、页脚版权、主题主色
 - **背景音乐**：添加/删除/排序歌曲；可填音频直链，也可上传本地音频到 `content/music/`；从列表移除的仓库内音频会一并从仓库删除。列表为空时博客不显示播放按钮
 
 > 没有令牌也可以在登录页点「只读浏览」，可以查看全部内容，但不能保存。
